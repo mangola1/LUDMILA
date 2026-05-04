@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="lud.css">
+    <title>Senac</title>
+     </head>
+         <body>
+ <header>
+    <a href="https://ma.senac.br/unidade/cep-santa-ines/">
+        <img src="SENAC.jpg" alt="banner do site" class="topo">
+    </a>
+
+    <button onclick="menu()">Menu</button>
+
+        <a href="https://www.instagram.com/ti.senac.sti" target="_blank">
+            <img src="idi.png" alt="Instagram">
+        </a>
+    </li>
+</header>
+
+<br>
+
+<div class="slider">
+    <div class="slides">
+        <img src="banner1.png" class="slide active">
+        <img src="banner2.png" class="slide">
+        <img src="banner3.png" class="slide">
+        <img src="banner4.png" class="slide">
+    </div>
+
+    <div class="dots">
+        <span onclick="currentSlide(0)" class="dot active"></span>
+        <span onclick="currentSlide(1)" class="dot"></span>
+        <span onclick="currentSlide(2)" class="dot"></span>
+        <span onclick="currentSlide(3)" class="dot"></span>
+    </div>
+</div>
+
+<br><br>
+
+<h2>Cursos do Senac Maranhão</h2>
+
+<div class="container">
+
+    <table>
+        <tr><th>Limpeza de Pele Avançada</th></tr>
+        <tr>
+            <td>
+                <a href="https://ma.senac.br/cursos/limpeza-de-pele-avancada-sao-luis-3/">
+                    <img src="LDP.jpg" width="100%">
+                </a>
+            </td>
+        </tr>
+    </table>
+
+    <table>
+        <tr><th>Introdução à Informática - Windows e Office</th></tr>
+        <tr>
+            <td>
+                <a href="https://ma.senac.br/cursos/introducao-a-informatica-windows-e-office-santa-ines-22/">
+                    <img src="INF.jpg" width="100%">
+                </a>
+            </td>
+        </tr>
+    </table>
+
+    <table>
+        <tr><th>Práticas Administrativas</th></tr>
+        <tr>
+            <td>
+                <a href="https://ma.senac.br/cursos/praticas-administrativas-sao-luis-3/">
+                    <img src="ADM.jpg" width="100%">
+                </a>
+            </td>
+        </tr>
+    </table>
+
+    <table>
+        <tr><th>Preparando-se para o Mercado de Trabalho</th></tr>
+        <tr>
+            <td>
+                <a href="https://ma.senac.br/cursos/preparando-se-para-o-mercado-de-trabalho-santa-ines-16/">
+                    <img src="ORA.jpeg" width="100%">
+                </a>
+            </td>
+        </tr>
+    </table>
+    
+         <table>
+             <tr>
+                <th>Depilação com Linha</th>
+             </tr>
+
+             <tr>
+                 <td>
+                     <a href="https://ma.senac.br/cursos/depilacao-com-linha-santa-ines-2/">
+                         <img src="DL.webp" width="100%">
+                     </a>
+                 </td>
+             </tr>
+         </table>
+    
+
+         <table>
+             <tr>
+                 <th>Drenagem Linfática Manual</th>
+             </tr>
+
+             <tr>
+                 <td>
+                     <a href="https://ma.senac.br/cursos/drenagem-linfatica-manual-sao-luis-2/">
+                         <img src="DLM.webp" width="100%">
+                     </a>
+                 </td>
+             </tr>
+         </table>
+   
+      
+         <table>
+             <tr>
+                <th>Cozinheiro</th>
+             </tr>
+
+             <tr>
+                  <td>
+                     <a href="https://ma.senac.br/editais_psg/edital-psg-no-17-2026-cozinheiro-sao-luis-ma/">
+                         <img src="C.jpg" width="100%">
+                     </a>
+                  </td>
+             </tr>
+         </table>
+
+</div>
+
+<br>
+
+<h2>Cadastro</h2>
+
+<input id="d1" placeholder="NOME"><br><br>
+<input id="d2" placeholder="CPF"><br><br>
+<input id="d3" placeholder="CONTATO"><br><br>
+<input id="d4" placeholder="EMAIL"><br><br>
+
+<button onclick="inscrever()">Inscrever</button>
+
+<p id="resultado"></p>
+
+<script>
+function inscrever(){
+    let nome = document.getElementById("d1").value;
+    let cpf = document.getElementById("d2").value;
+    let contato = document.getElementById("d3").value;
+    let email = document.getElementById("d4").value;
+
+    document.getElementById("resultado").innerHTML =
+        "Nome: " + nome + "<br>" +
+        "CPF: " + cpf + "<br>" +
+        "Contato: " + contato + "<br>" +
+        "E-mail: " + email;
+}
+</script>
+
+<footer>
+    <div>Seg a Dom - 09:00 até 21:00</div>
+    <div>Atendimento ao cliente: (99)99999-9999</div>
+    <div>© 2026 - Todos os direitos reservados</div>
+
+    </a>
+</footer>
+
+
+</html>

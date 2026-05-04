@@ -1,0 +1,243 @@
+
+         <header>
+             <a href="https://ma.senac.br/unidade/cep-santa-ines/">
+             <img src="SENAC.jpg" alt="bannr do site" class="topo">
+             <a  href="https://www.instagram.com/ti.senac.sti?igsh=MXZvZnJmMHd2dmljdg==/"></a>
+         </a>
+             <button onclick="menu()">menu</button>
+             <li class="oceanwp.instagram">
+             <a href="https://www.instagram.com/ti.senac.sti" target="_blank">
+             <img src="idi.png">
+             </a></li>
+     <br>
+         </header>
+
+         <div class="slider">
+
+  <div class="slides">
+    <img src="LDP.jpg" class="slide active">
+    <img src="INF.jpg" class="slide">
+    <img src="ADM.jpg" class="slide">
+    <img src="ORA.jpeg" class="slide">
+  </div>
+
+  <div class="dots">
+    <span onclick="currentSlide(0)" class="dot active"></span>
+    <span onclick="currentSlide(1)" class="dot"></span>
+    <span onclick="currentSlide(2)" class="dot"></span>
+    <span onclick="currentSlide(3)" class="dot"></span>
+  </div>
+
+</div>
+     <br>
+     <br>
+     <br>
+     <br>
+
+     <h2>Cursos do Senac Maranhão</h2>
+     <br>
+     <br>
+
+     <div class="container">
+         <table>
+             <tr><th>Limpeza de Pele Avançada</th></tr>
+
+         <tr>
+             <td>
+                  <a href="https://ma.senac.br/cursos/limpeza-de-pele-avancada-sao-luis-3/">
+                 <img src="LDP.jpg" width="100%"></a>
+             </td>
+         </tr>
+
+         </table>
+        
+         <table>
+             <tr><th>Introducao à Informatica - Windows e Office</th></tr> 
+
+         <tr>
+             <td>
+                 <a href="https://ma.senac.br/cursos/introducao-a-informatica-windows-e-office-santa-ines-22/">
+                 <img src="INF.jpg" width="100%"></a>               
+             </td>
+         </tr>
+
+         </table>
+   
+
+         <table>
+             <tr><th>Práticas Administrativas</th></tr>
+
+             <tr>
+             <td>
+                 <a href="https://ma.senac.br/cursos/praticas-administrativas-sao-luis-3/">
+                 <img src="ADM.jpg" width="100%"></a>
+             </td>
+             </tr>
+
+         </table>
+     
+
+         <table>
+            <tr><th>Preparando-se para o Mercado de Trabalho</th></tr>
+
+             <tr>
+             <td>
+                 <a href="https://ma.senac.br/cursos/preparando-se-para-o-mercado-de-trabalho-santa-ines-16/">
+                 <img src="ORA.jpeg" width="100%"></a>
+             </td>
+             </tr>
+
+         </table>
+   
+
+         <table>
+             <tr><th>Depilação com Linha</th></tr>
+
+             <tr>
+             <td>
+                 <a href="https://ma.senac.br/cursos/depilacao-com-linha-santa-ines-2/">
+                 <img src="DL.webp" width="100%"></a>
+             </td>
+             </tr>
+
+         </table>
+    
+
+         <table>
+            <tr><th>Drenagem Linfática Manual</th></tr>
+
+             <tr>
+             <td>
+                 <a href="https://ma.senac.br/cursos/drenagem-linfatica-manual-sao-luis-2/">
+                 <img src="DLM.webp" width="100%"></a>
+             </td>
+             </tr>
+
+         </table>
+   
+      
+         <table>
+            <tr><th>Cozinheiro</th></tr>
+
+         <tr>
+             <td>
+             <a href="https://ma.senac.br/editais_psg/edital-psg-no-17-2026-cozinheiro-sao-luis-ma/">
+             <img src="C.jpg" width="100%"></a>
+             </td>
+         </tr>
+
+         </table>
+
+         </div>
+     <br>
+
+ </body>
+         <br>
+
+             </html>
+         <br>
+ <body>
+         <h2>Cadastro</h2>
+
+        <input id="d1" placeholder="NOME"><br><br>
+        <input id="d2" placeholder="CPF"><br><br>
+        <input id="d3" placeholder="CONTATO"><br><br>
+        <input id="d4" placeholder="EMAIL"><br><br>
+
+        <button onclick="inscrever()">inscrever</button>
+
+        <p id="resultado"></p>
+
+<script>
+
+        function inscrever(){
+        let nome = (document.getElementById("d1").value);
+        let cpf = (document.getElementById("d2").value);
+        let contato = (document.getElementById("d3").value);
+        let email = (document.getElementById("d4").value);
+
+         document.getElementById("resultado").innerHTML =
+             "Nome::" + nome + "<br>" +
+             "CPF::" + cpf + "<br>" + 
+             "Contato::" + contato + "<br>" +
+             "E-mail::" + email + "<br>";
+        }
+
+     </script>
+         <br>
+         <br>
+         <br>
+     <footer>
+
+             <div>seg a dom - 09:00 até 21:00</div>
+             <div>Atentimento ao clinte: (99)99999-9999</div>
+             <div>© 2026, Bold Limited. Todos os direitos reservados.</div>
+             <ul class="Instagram"></ul>
+             <a href="https://www.instagram.com/ti.senac.sti" target="_blank">
+             <img src="idi.png"
+             alt="Instagram"> 
+             </a>
+              <style>
+
+        body {
+            background-color: rgb(0, 17, 248);
+            color: white;
+            margin: 0;
+            text-align: center;
+        }
+
+        img {
+            width: 200px;
+            display: block;
+            margin: 20px auto;
+            color: rgb(255, 255, 255);
+            background-color:rgb(255, 255, 255)
+        }
+
+         a {
+            align-items: center;
+            color: rgb(25, 0, 255);
+        }
+
+         foto{
+            align-items: center;
+        }
+      
+         footer {
+            background-color: rgb(0, 0, 0);
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            font-size: 18px;
+            padding: 5px;
+            color: white;
+    
+       }
+    
+         script{
+           background-color: aliceblue;
+       }
+
+         input {
+           background-color: rgb(247, 234, 234);
+       }
+
+         button{
+           background-color: rgb(255, 255, 255);
+        
+       }
+         @media (max-width: 768px){
+         .Páginainicial{
+             width: 90%;
+             padding: 20px;
+       }}
+    
+         .insta.icon {
+             width: 12px;
+             height: auto;
+             background-color: rgb(3, 0, 0);
+             padding: 1px;
+             justify-content: space-evenly;
+        }
+       
+     </footer>
